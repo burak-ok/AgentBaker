@@ -20,8 +20,8 @@ IG_SKIP_FILE="/etc/ig.d/skip_vhd_ig"
 # Since ig-gadgets is NOT in components.json (no Renovate coverage), its version
 # must be updated manually here whenever ig is bumped for AzureLinux.
 # testInspektorGadgetAssets should catch this behavior if we're off.
-IG_GADGETS_DEB_VERSION="0.49.1-ubuntu20.04u1"
-IG_GADGETS_RPM_VERSION="0.49.1-1.azl3"
+IG_GADGETS_DEB_VERSION="0.50.1-ubuntu20.04u1"
+IG_GADGETS_RPM_VERSION="0.50.1-1.azl3"
 
 ig_detect_arch() {
     CPU_ARCH=$(getCPUArch)
